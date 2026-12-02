@@ -1,0 +1,25 @@
+# Ambiente virtual Python
+.venv/
+venv/
+env/
+
+# Cache e arquivos compilados do Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Arquivos locais e sensíveis gerados pelo PMG
+vault.enc
+*.enc
+QR_CODE.png
+
+# Variáveis de ambiente e chaves
+.env
+*.key
+*.pem
+
+# Arquivos de sistema operacional e editores (IDE)
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
