@@ -45,8 +45,8 @@ PMG/
 Abra o terminal e execute os comandos abaixo (substitua `USUARIO` e `REPOSITORIO` pelo endereço exato do seu repositório no GitHub):
 
 ```bash
-git clone https://github.com/USUARIO/REPOSITORIO.git
-cd REPOSITORIO
+git clone https://github.com/rafaeldasilva-byte/PMG-Gerenciador-Senhas.git
+cd PMG-Gerenciador-Senhas
 ```
 
 ---
